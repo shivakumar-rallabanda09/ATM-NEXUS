@@ -64,4 +64,4 @@ ATM-NEXUS/
 - Aveta Abhiram
 
 ## Note
-Never upload your
+Never upload your .env file to GitHub. It contains your database password and secret key.
