@@ -1,0 +1,328 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | ATM NEXUS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="app-body">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a class="brand" href="home.html">
+            🛡️ ATM <b>NEXUS</b>
+        </a>
+
+        <nav>
+
+            <a class="active" href="home.html">
+                🏠 Dashboard
+            </a>
+
+            <a href="risk.html">
+                🎯 Risk Meter
+            </a>
+
+            <a href="transactions.html">
+                💳 Transactions
+            </a>
+
+            <a href="complaints.html">
+                🚨 Report Fraud
+            </a>
+
+            <a href="admin.html">
+                📊 Admin Monitor
+            </a>
+
+        </nav>
+
+       <a class="logout" href="login.html" onclick="logoutUser(event)">
+    ↪ Logout
+      </a>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <header class="page-head">
+
+            <div>
+
+                <span class="eyebrow">
+                    ATM SECURITY CENTER
+                </span>
+
+                <h1>
+                    Security Dashboard 🛡️
+                </h1>
+
+                <p>
+                    Monitor ATM transactions, analyze fraud risks
+                    and protect financial activity.
+                </p>
+
+            </div>
+
+            <div class="status-pill">
+                ● SYSTEM ONLINE
+            </div>
+
+        </header>
+
+
+        <!-- STAT CARDS -->
+        <section class="cards four">
+
+            <div class="stat-card">
+
+                <span>💳</span>
+
+                <small>
+                    Total Transactions
+                </small>
+
+<b id="totalTransactions">
+    128
+</b>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>🟢</span>
+
+                <small>
+                    Approved
+                </small>
+
+               <b id="approvedTransactions">
+    121
+</b>
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>🟡</span>
+
+                <small>
+                    Alerts
+                </small>
+
+               <b id="alertTransactions">
+    05
+</b>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>🔴</span>
+
+                <small>
+                    Blocked
+                </small>
+
+               <b id="blockedTransactions">
+    02
+</b>
+
+            </div>
+
+        </section>
+
+
+        <!-- DASHBOARD GRID -->
+        <section class="dashboard-grid">
+
+
+            <!-- RISK PANEL -->
+            <div class="panel">
+
+                <div class="panel-head">
+
+                    <h3>
+                        Current Security Risk
+                    </h3>
+
+                    <span>
+                        🎯
+                    </span>
+
+                </div>
+
+
+                <div class="risk-summary">
+
+                    <div class="gauge">
+
+                        <div class="gauge-inner">
+
+                            <b>
+                                18
+                            </b>
+
+                            <small>
+                                LOW RISK
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div>
+
+                        <h2>
+                            System Stable
+                        </h2>
+
+                        <p>
+                            Current transaction activity is
+                            within the normal security range.
+                        </p>
+
+                        <a href="risk.html" class="btn">
+                            View Risk Meter →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK ACTIONS -->
+            <div class="panel">
+
+                <div class="panel-head">
+
+                    <h3>
+                        Quick Actions
+                    </h3>
+
+                    <span>
+                        ⚡
+                    </span>
+
+                </div>
+
+
+                <div class="quick-actions">
+
+                    <a href="transactions.html" class="action-card">
+
+                        💳
+
+                        <div>
+                            <b>
+                                Transactions
+                            </b>
+
+                            <small>
+                                View recent ATM activity
+                            </small>
+                        </div>
+
+                    </a>
+
+
+                    <a href="risk.html" class="action-card">
+
+                        🎯
+
+                        <div>
+                            <b>
+                                Risk Meter
+                            </b>
+
+                            <small>
+                                Analyze transaction risk
+                            </small>
+                        </div>
+
+                    </a>
+
+
+                    <a href="complaints.html" class="action-card">
+
+                        🚨
+
+                        <div>
+                            <b>
+                                Report Fraud
+                            </b>
+
+                            <small>
+                                Submit suspicious activity
+                            </small>
+                        </div>
+
+                    </a>
+
+
+                    <a href="admin.html" class="action-card">
+
+                        📊
+
+                        <div>
+                            <b>
+                                Admin Monitor
+                            </b>
+
+                            <small>
+                                Monitor security decisions
+                            </small>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- SYSTEM FLOW -->
+        <div class="info-banner">
+
+            🧠
+
+            <div>
+
+                <b>
+                    ATM NEXUS Security Engine
+                </b>
+
+                <span>
+                    Transaction data → preprocessing →
+                    fraud detection → risk scoring →
+                    decision engine → approve / alert / block.
+                </span>
+
+            </div>
+
+        </div>
+
+
+    </main>
+    
+<script src="js/app.js"></script>
+</body>
+</html>

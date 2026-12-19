@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Monitor | ATM NEXUS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body class="app-body">
+
+
+<aside class="sidebar">
+
+    <a class="brand" href="home.html">
+        🛡️ ATM <b>NEXUS</b>
+    </a>
+
+
+    <nav>
+
+        <a href="home.html">
+            🏠 Dashboard
+        </a>
+
+        <a href="risk.html">
+            🎯 Risk Meter
+        </a>
+
+        <a href="transactions.html">
+            💳 Transactions
+        </a>
+
+        <a href="complaints.html">
+            🚨 Report Fraud
+        </a>
+
+        <a class="active" href="admin.html">
+            📊 Admin Monitor
+        </a>
+
+    </nav>
+
+
+    <a class="logout" href="login.html">
+        ↪ Logout
+    </a>
+
+</aside>
+
+
+
+<main class="content">
+
+
+<header class="page-head">
+
+    <div>
+
+        <span class="eyebrow">
+            ADMIN MONITORING
+        </span>
+
+        <h1>
+            Security Operations 📊
+        </h1>
+
+        <p>
+            High-level view of transaction decisions and alerts.
+        </p>
+
+    </div>
+
+
+    <div class="status-pill">
+        ● MODEL ONLINE
+    </div>
+
+</header>
+
+
+
+<section class="cards four">
+
+
+<div class="stat-card">
+
+    <span>🟢</span>
+
+    <small>
+        Approved
+    </small>
+
+    <b>
+        121
+    </b>
+
+</div>
+
+
+
+<div class="stat-card">
+
+    <span>🟡</span>
+
+    <small>
+        Alerts
+    </small>
+
+    <b>
+        05
+    </b>
+
+</div>
+
+
+
+<div class="stat-card">
+
+    <span>🔴</span>
+
+    <small>
+        Blocked
+    </small>
+
+    <b>
+        02
+    </b>
+
+</div>
+
+
+
+<div class="stat-card">
+
+    <span>⚙️</span>
+
+    <small>
+        Engine Status
+    </small>
+
+    <b>
+        99.9%
+    </b>
+
+</div>
+
+
+</section>
+
+
+
+<section class="dashboard-grid">
+
+
+<div class="panel">
+
+    <div class="panel-head">
+
+        <h3>
+            Decision Engine Flow
+        </h3>
+
+        <span>
+            🧠
+        </span>
+
+    </div>
+
+
+    <div class="flow">
+
+
+        <div>
+
+            💳
+
+            <b>
+                Transaction
+            </b>
+
+            <small>
+                Collected
+            </small>
+
+        </div>
+
+
+        <i>
+            →
+        </i>
+
+
+        <div>
+
+            🧹
+
+            <b>
+                Preprocess
+            </b>
+
+            <small>
+                Prepared
+            </small>
+
+        </div>
+
+
+        <i>
+            →
+        </i>
+
+
+        <div>
+
+            🤖
+
+            <b>
+                Fraud Model
+            </b>
+
+            <small>
+                Score
+            </small>
+
+        </div>
+
+
+        <i>
+            →
+        </i>
+
+
+        <div>
+
+            ⚖️
+
+            <b>
+                Decision
+            </b>
+
+            <small>
+                Approve / Alert / Block
+            </small>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<div class="panel">
+
+
+    <div class="panel-head">
+
+        <h3>
+            Alert Queue
+        </h3>
+
+        <span>
+            🚨
+        </span>
+
+    </div>
+
+
+    <div class="alert-item">
+
+        <span>
+            🔴
+        </span>
+
+        <div>
+
+            <b>
+                TX1025 — High Risk
+            </b>
+
+            <small>
+                Transaction blocked automatically
+            </small>
+
+        </div>
+
+        <em>
+            91
+        </em>
+
+    </div>
+
+
+
+    <div class="alert-item">
+
+        <span>
+            🟡
+        </span>
+
+        <div>
+
+            <b>
+                TX1026 — Medium Risk
+            </b>
+
+            <small>
+                Manual review recommended
+            </small>
+
+        </div>
+
+        <em>
+            64
+        </em>
+
+    </div>
+
+
+</div>
+
+
+</section>
+
+
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>

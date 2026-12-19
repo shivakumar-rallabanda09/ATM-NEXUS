@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Transactions | ATM NEXUS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body class="app-body">
+
+
+<aside class="sidebar">
+
+    <a class="brand" href="home.html">
+        🛡️ ATM <b>NEXUS</b>
+    </a>
+
+
+    <nav>
+
+        <a href="home.html">
+            🏠 Dashboard
+        </a>
+
+        <a href="risk.html">
+            🎯 Risk Meter
+        </a>
+
+        <a class="active" href="transactions.html">
+            💳 Transactions
+        </a>
+
+        <a href="complaints.html">
+            🚨 Report Fraud
+        </a>
+
+        <a href="admin.html">
+            📊 Admin Monitor
+        </a>
+
+    </nav>
+
+
+    <a class="logout" href="login.html">
+        ↪ Logout
+    </a>
+
+</aside>
+
+
+
+<main class="content">
+
+
+<header class="page-head">
+
+    <div>
+
+        <span class="eyebrow">
+            TRANSACTION MONITORING
+        </span>
+
+        <h1>
+            ATM Transactions 💳
+        </h1>
+
+        <p>
+            Review transaction information and security decisions.
+        </p>
+
+    </div>
+
+</header>
+
+
+
+<div class="panel table-panel">
+
+
+    <div class="toolbar">
+
+        <h3>
+            Recent Transactions
+        </h3>
+
+        <input
+            id="search"
+            onkeyup="filterTable()"
+            placeholder="🔎 Search transaction..."
+        >
+
+    </div>
+
+
+
+    <div class="table-scroll">
+
+        <table id="txnTable">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Date & Time</th>
+
+                    <th>ATM</th>
+
+                    <th>Type</th>
+
+                    <th>Amount</th>
+
+                    <th>Risk</th>
+
+                    <th>Decision</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>#TX1028</td>
+
+                    <td>03 Sep, 08:42 PM</td>
+
+                    <td>ATM-HYD-104</td>
+
+                    <td>Withdrawal</td>
+
+                    <td>₹2,000</td>
+
+                    <td>
+                        <span class="tag safe">
+                            18 LOW
+                        </span>
+                    </td>
+
+                    <td>
+                        <span class="decision approved">
+                            ✓ Approved
+                        </span>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>#TX1027</td>
+
+                    <td>03 Sep, 06:15 PM</td>
+
+                    <td>ATM-HYD-221</td>
+
+                    <td>Withdrawal</td>
+
+                    <td>₹5,000</td>
+
+                    <td>
+                        <span class="tag safe">
+                            26 LOW
+                        </span>
+                    </td>
+
+                    <td>
+                        <span class="decision approved">
+                            ✓ Approved
+                        </span>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>#TX1026</td>
+
+                    <td>03 Sep, 04:11 PM</td>
+
+                    <td>ATM-HYD-109</td>
+
+                    <td>Transfer</td>
+
+                    <td>₹12,000</td>
+
+                    <td>
+                        <span class="tag warn">
+                            64 MEDIUM
+                        </span>
+                    </td>
+
+                    <td>
+                        <span class="decision alert">
+                            ! Alerted
+                        </span>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>#TX1025</td>
+
+                    <td>03 Sep, 01:28 PM</td>
+
+                    <td>ATM-HYD-087</td>
+
+                    <td>Withdrawal</td>
+
+                    <td>₹25,000</td>
+
+                    <td>
+                        <span class="tag high">
+                            91 HIGH
+                        </span>
+                    </td>
+
+                    <td>
+                        <span class="decision blocked">
+                            × Blocked
+                        </span>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>#TX1024</td>
+
+                    <td>02 Sep, 09:30 PM</td>
+
+                    <td>ATM-HYD-104</td>
+
+                    <td>Balance</td>
+
+                    <td>₹0</td>
+
+                    <td>
+                        <span class="tag safe">
+                            09 LOW
+                        </span>
+                    </td>
+
+                    <td>
+                        <span class="decision approved">
+                            ✓ Approved
+                        </span>
+                    </td>
+
+                </tr>
+
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+</main>
+
+
+<script src="js/app.js"></script>
+
+</body>
+
+</html>

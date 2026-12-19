@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Report Fraud | ATM NEXUS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body class="app-body">
+
+
+<aside class="sidebar">
+
+    <a class="brand" href="home.html">
+        🛡️ ATM <b>NEXUS</b>
+    </a>
+
+
+    <nav>
+
+        <a href="home.html">
+            🏠 Dashboard
+        </a>
+
+        <a href="risk.html">
+            🎯 Risk Meter
+        </a>
+
+        <a href="transactions.html">
+            💳 Transactions
+        </a>
+
+        <a class="active" href="complaints.html">
+            🚨 Report Fraud
+        </a>
+
+        <a href="admin.html">
+            📊 Admin Monitor
+        </a>
+
+    </nav>
+
+
+    <a class="logout" href="login.html">
+        ↪ Logout
+    </a>
+
+</aside>
+
+
+
+<main class="content">
+
+
+<header class="page-head">
+
+    <div>
+
+        <span class="eyebrow">
+            FRAUD COMPLAINT & REPORTING
+        </span>
+
+        <h1>
+            Report Unauthorized Activity 🚨
+        </h1>
+
+        <p>
+            Record transaction details and supporting evidence
+            for further investigation.
+        </p>
+
+    </div>
+
+</header>
+
+
+
+<section class="complaint-grid">
+
+
+<div class="panel">
+
+    <h3>
+        Submit Complaint
+    </h3>
+
+
+    <form
+        onsubmit="submitComplaint(event)"
+        class="form-grid">
+
+
+        <label>
+
+            Transaction ID
+
+           <input
+    type="text"
+    placeholder="e.g. TX1025"
+    required
+>
+
+        </label>
+
+
+
+        <label>
+
+            Complaint Type
+
+           <select class="complaint-type">
+
+                <option>
+                    Unauthorized ATM withdrawal
+                </option>
+
+                <option>
+                    Suspicious transaction
+                </option>
+
+                <option>
+                    Card / ATM issue
+                </option>
+
+                <option>
+                    Other financial fraud
+                </option>
+
+            </select>
+
+        </label>
+
+
+
+        <label class="full-field">
+
+            Description
+
+           <textarea
+         class="complaint-description"
+        placeholder="Describe what happened..."
+        required>
+        </textarea>
+
+        </label>
+
+
+
+        <label class="full-field upload">
+
+            📎 Supporting Evidence
+
+            <input type="file">
+
+        </label>
+
+
+
+        <button class="btn full-field">
+            Submit Secure Complaint →
+        </button>
+
+
+    </form>
+
+
+    <p
+        id="complaintMsg"
+        class="form-msg">
+    </p>
+    <div class="panel" style="margin-top:20px;">
+
+    <h3>
+        Complaint History
+    </h3>
+
+    <div id="complaintHistory">
+        <p>No complaints submitted yet.</p>
+    </div>
+
+</div>
+
+</div>
+
+
+
+<div class="panel support">
+
+    <h3>
+        Complaint Support
+    </h3>
+
+
+   <div class="support-card">
+
+    👮
+
+    <div>
+
+        <b>
+            Cybercrime / Police
+        </b>
+
+        <span>
+            Use your local official cybercrime
+            or police complaint channel.
+        </span>
+
+    </div>
+
+</div>
+
+
+    <div class="support-card">
+
+        🏦
+
+        <div>
+
+            <b>
+                RBI Complaint / Grievance
+            </b>
+
+            <span>
+                Access your bank's grievance process
+                and RBI complaint support as applicable.
+            </span>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="support-card">
+
+        🧾
+
+        <div>
+
+            <b>
+                Keep Your Evidence
+            </b>
+
+            <span>
+                Transaction IDs, dates, amounts and
+                supporting documents can assist investigation.
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</section>
+
+
+</main>
+
+
+<script src="js/app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | ATM NEXUS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <!-- LEFT SIDE -->
+    <div class="auth-visual">
+
+        <div class="logo-big">
+            🛡️
+        </div>
+
+        <h1>
+            Welcome to
+            <span>ATM NEXUS</span>
+        </h1>
+
+        <p>
+            Your intelligent ATM fraud detection and prevention
+            security center.
+        </p>
+
+        <div class="security-points">
+
+            <div>✓ AI Risk Scoring</div>
+
+            <div>✓ Transaction Monitoring</div>
+
+            <div>✓ Fraud Detection</div>
+
+            <div>✓ Complaint Support</div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE LOGIN BOX -->
+    <div class="auth-box">
+
+        <a href="index.html" class="back">
+            ← Back
+        </a>
+
+        <div class="auth-icon">
+            🔐
+        </div>
+
+        <span class="eyebrow">
+            SECURE ACCESS
+        </span>
+
+        <h2>
+            User Login
+        </h2>
+
+        <p class="muted">
+            Sign in to monitor and protect your ATM transactions.
+        </p>
+
+
+      <form id="loginForm">
+
+<p style="text-align:center; margin-top:20px;">
+    Don't have an account?
+    <a href="register.html">
+        Create Account
+    </a>
+</p>
+            <label>
+                Email / User ID
+            </label>
+
+            <input
+                id="user"
+                type="text"
+                placeholder="Enter your email or user ID"
+                required
+            >
+
+
+            <label>
+                Password
+            </label>
+
+            <div class="password">
+
+                <input
+                    id="pass"
+                    type="password"
+                    placeholder="Enter password"
+                    required
+                >
+
+                <button
+                    type="button"
+                    onclick="togglePass()">
+                    👁
+                </button>
+
+            </div>
+
+
+            <div class="row-between">
+
+                <label class="check">
+
+                    <input type="checkbox">
+
+                    Remember me
+
+                </label>
+
+                <a href="#">
+                    Forgot password?
+                </a>
+
+            </div>
+
+
+            <button type="submit" class="btn full">
+                Login Securely →
+            </button>
+
+        </form>
+
+
+        <p id="loginMsg" class="form-msg"></p>
+
+
+        <p class="bottom-note">
+            ATM NEXUS Security Platform
+        </p>
+
+    </div>
+
+
+
+<script>
+    function togglePass() {
+        const password = document.getElementById("pass");
+
+        if (password.type === "password") {
+            password.type = "text";
+        } else {
+            password.type = "password";
+        }
+    }
+</script>   
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
