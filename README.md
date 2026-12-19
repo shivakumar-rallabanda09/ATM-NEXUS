@@ -12,7 +12,7 @@ A web-based ATM fraud detection system that monitors transactions, flags risky a
 ## Tech Stack
 - Frontend: HTML, CSS, JavaScript
 - Backend: Node.js, Express
-- Database: (add the database name you used)
+- Database: Mysql
 
 ## How to Run
 1. Clone the repository
